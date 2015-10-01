@@ -16,8 +16,8 @@ struc Meas
     auto ds =  nkvdb::Storage::Create(storage_path);
 ```
 
-    ds - is shared ptr, and if you forget call ds->Close(), that method called automaticaly.
-    **if storage_path already exists, ngvdb remove storage_path and create new.**
+ds - is shared ptr, and if you forget call ds->Close(), that method called automaticaly.
+**if storage_path already exists, ngvdb remove storage_path and create new.**
 
 ## Openning storage
 ```C++
