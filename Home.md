@@ -28,11 +28,8 @@ ds - is shared ptr, and if you forget call ds->Close(), that method called autom
 ### Write one measurment
 ```C++
     nkvdb::Meas meas = nkvdb::Meas::empty();
-    nkvdb::Time end_it = (meas2write * write_iteration);
-    nkvdb::Time queryFrom = 20;
-    nkvdb::Time queryFrom2 = 22;
-    nkvdb::Id   Id = 1;
-
+    meas.id=1;
+    meas.time=1;
     ds->append(meas);
 ```
 ### Write arrays
