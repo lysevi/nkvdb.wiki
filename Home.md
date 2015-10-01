@@ -66,7 +66,7 @@ and woth **time** from 10 to 30
 ### Read value in time point
 Return all unique values (unique defines by id) from with time less than tpoint.
 ```C++
-nkvdbTime tpoint=...
+nkvdb::Time tpoint=...
 auto reader=ds->readInTimePoint(tpoint);
 nkvdb::Meas::MeasList output{};
 reader->readAll(&output);
